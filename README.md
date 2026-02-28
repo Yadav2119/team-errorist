@@ -1,8 +1,7 @@
 # 🚨 CrisisMitra – Offline-First Emergency Response Platform
 **“Every Second Counts”**  
 
-<!-- 🏆 **1st Place – JARVIS 24-Hour Hackathon** -->
-<!-- CrisisMitra is a 1st place winning offline-first disaster response platform helping civilians report emergencies & responders coordinate incidents via maps. Built for low or no connectivity, it ensures reliability & accessibility. -->
+🏆 **1st Place – JARVIS 24-Hour Hackathon**
 
 
 
